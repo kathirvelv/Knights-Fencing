@@ -50,7 +50,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-base sm:text-lg text-[#4B5651] leading-relaxed max-w-2xl">
-                Hundreds of your neighbors trust LD-56 Knights Fencing to transform their yards into
+                Hundreds of your neighbors trust Knights Fencing to transform their yards into
                 private sanctuaries. Fast installations, HOA-approved designs, and premium materials
                 built to last.
               </p>
@@ -131,7 +131,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto text-center space-y-3 mb-12">
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#C6933A]">
-              Why Choose LD-56 Knights Fencing
+              Why Choose Knights Fencing
             </span>
             <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#123228]">
               Crafted for Knightdale Yards &amp; Subdivision Standards

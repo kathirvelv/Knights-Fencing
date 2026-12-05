@@ -1,7 +1,7 @@
 import React from 'react';
 
 /**
- * Custom vector emblem & wordmark for LD-56 Knights Fencing.
+ * Custom vector emblem & wordmark for Knights Fencing.
  * Combines a heraldic knight shield with three architectural fence pickets.
  */
 export default function Logo({ variant = 'dark', showLocation = true, compact = false }) {
@@ -42,24 +42,13 @@ export default function Logo({ variant = 'dark', showLocation = true, compact = 
 
       {/* Wordmark Lockup */}
       <div className="flex flex-col leading-none min-w-0">
-        <div className="flex items-center gap-1.5">
-          <span
-            className={`inline-flex items-center px-1.5 py-0.5 rounded text-[9px] sm:text-[10px] font-bold tracking-wider uppercase shrink-0 ${
-              isLight
-                ? 'bg-[#D4A853] text-[#123228]'
-                : 'bg-[#123228] text-[#D4A853]'
-            }`}
-          >
-            LD-56
-          </span>
-          <span
-            className={`font-display font-extrabold tracking-tight whitespace-nowrap ${
-              compact ? 'text-sm sm:text-base' : 'text-sm sm:text-lg'
-            } ${isLight ? 'text-white' : 'text-[#123228]'}`}
-          >
-            Knights Fencing
-          </span>
-        </div>
+        <span
+          className={`font-display font-extrabold tracking-tight whitespace-nowrap ${
+            compact ? 'text-sm sm:text-base' : 'text-base sm:text-lg'
+          } ${isLight ? 'text-white' : 'text-[#123228]'}`}
+        >
+          Knights Fencing
+        </span>
         {showLocation && (
           <span
             className={`mt-1 text-[10px] sm:text-[11px] font-medium tracking-wide whitespace-nowrap ${

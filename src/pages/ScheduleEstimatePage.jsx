@@ -55,7 +55,7 @@ export default function ScheduleEstimatePage() {
               Schedule Your On-Site Estimate
             </h1>
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed max-w-2xl">
-              Book a free yard walkthrough and exact property-line measurement with LD-56 Knights
+              Book a free yard walkthrough and exact property-line measurement with Knights
               Fencing—and unlock your custom HOA Submission Blueprint at no extra charge.
             </p>
           </div>

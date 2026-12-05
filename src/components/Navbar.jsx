@@ -61,7 +61,7 @@ export default function Navbar() {
           {/* Brand Logo */}
           <Link
             to="/"
-            aria-label="LD-56 Knights Fencing Home"
+            aria-label="Knights Fencing Home"
             className="min-w-0 shrink focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C6933A] rounded-xl"
           >
             <Logo variant="dark" />

@@ -1,7 +1,6 @@
 export const BUSINESS_INFO = {
-  name: 'LD-56 Knights Fencing',
+  name: 'Knights Fencing',
   shortName: 'Knights Fencing',
-  badge: 'LD-56',
   location: 'Knightdale, NC',
   serviceArea: 'Knightdale & Eastern Wake County',
   phoneDisplay: '(919) 815-3388',
