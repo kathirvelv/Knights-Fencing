@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-pine-950: #0c221b;
+  --color-pine-900: #123228;
+  --color-pine-800: #194537;
+  --color-pine-700: #215948;
+  --color-brass-500: #c6933a;
+  --color-brass-400: #d4a853;
+  --color-brass-300: #e5c685;
+  --color-cream-50: #faf8f4;
+  --color-cream-100: #f3efe6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #faf8f4;
+    color: #1d2622;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom accessible range input styling for the Cost Estimator */
+input[type="range"].knight-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: #e5e0d5;
+  outline: none;
+}
+
+input[type="range"].knight-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #123228;
+  border: 3px solid #d4a853;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(18, 50, 40, 0.28);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].knight-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+}
+
+input[type="range"].knight-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #123228;
+  border: 3px solid #d4a853;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(18, 50, 40, 0.28);
+}
